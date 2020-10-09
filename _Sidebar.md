@@ -1,6 +1,6 @@
-**[Google](https://www.google.fr/)**
+**[Home](https://github.com/TaktixOrganization/Taktix/wiki)**
 
-**[Google](https://www.google.fr/)**
+**[Pajeeee 2](https://github.com/TaktixOrganization/Taktix/wiki/Page-2)**
 
 **[Google](https://www.google.fr/)**
 
